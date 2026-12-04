@@ -1,0 +1,6 @@
+build/
+dist/
+xcuserdata/
+.DS_Store
+AppStore/Checklist.md
+AppStore/Listing.md
